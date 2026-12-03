@@ -11,11 +11,11 @@ Thanks for wanting to help. This covers every Ratatoskr repo. Each one's README 
 
 ## The CLA
 
-By opening a pull request, you agree to the [Contributor License Agreement](https://docs.wraith.io/about/cla/). It keeps your copyright with you, and lets the project offer [commercial licenses](https://docs.wraith.io/about/commercial/) alongside the open source one. Please read it before sending code.
+By opening a pull request, you agree to the [Contributor License Agreement](https://wraith.io/docs/about/cla/). It keeps your copyright with you, and lets the project offer [commercial licenses](https://wraith.io/docs/about/commercial/) alongside the open source one. Please read it before sending code.
 
 ## What we won't take
 
-- Anything that hides from, disables or gets around anti-cheat, or is made for cheating in online games. See [Anti-cheat](https://docs.wraith.io/about/anticheat/).
+- Anything that hides from, disables or gets around anti-cheat, or is made for cheating in online games. See [Anti-cheat](https://wraith.io/docs/about/anticheat/).
 - Code you didn't write and can't license to us, or that comes under a license that doesn't fit the project's.
 
 ## Pull requests

@@ -11,13 +11,13 @@ Everything's pre-release, so expect things to change.
 ## Links
 
 - [wraith.io](https://wraith.io) to get Wraith
-- [docs.wraith.io](https://docs.wraith.io) for guides and the API
-- [hub.wraith.io](https://hub.wraith.io) for mods
+- [wraith.io/docs](https://wraith.io/docs) for guides and the API
+- [wraith.io](https://wraith.io) for mods
 - [salamander.io](https://salamander.io) for Salamander
 
 ## Anti-cheat
 
-Wraith is for single-player games, offline play and games that welcome mods. It doesn't hide from anti-cheat, and we won't help anyone get past it. See [Anti-cheat](https://docs.wraith.io/about/anticheat/).
+Wraith is for single-player games, offline play and games that welcome mods. It doesn't hide from anti-cheat, and we won't help anyone get past it. See [Anti-cheat](https://wraith.io/docs/about/anticheat/).
 
 ## Helping out
 

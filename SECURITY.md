@@ -22,6 +22,6 @@ Things like:
 
 ## Not in scope
 
-- **What mods can do.** Plugins run native code inside the game with the same rights as the game. That's what they're for, so only install mods you trust. Report a harmful mod on its page on the [Hub](https://hub.wraith.io) instead, and it'll be pulled.
-- **Anti-cheat.** Wraith doesn't hide from it, on purpose, so a game spotting Wraith isn't a bug. See [Anti-cheat](https://docs.wraith.io/about/anticheat/).
+- **What mods can do.** Plugins run native code inside the game with the same rights as the game. That's what they're for, so only install mods you trust. Report a harmful mod on its page on the [Hub](https://wraith.io) instead, and it'll be pulled.
+- **Anti-cheat.** Wraith doesn't hide from it, on purpose, so a game spotting Wraith isn't a bug. See [Anti-cheat](https://wraith.io/docs/about/anticheat/).
 - Problems in a game itself, or in the third-party libraries we use. Report those upstream, though tell us if Wraith makes one worse.
